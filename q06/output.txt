@@ -1,0 +1,3 @@
+WalkInPatient priority=2
+AppointmentPatient priority=1
+EmergencyPatient priority=0

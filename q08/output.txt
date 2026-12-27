@@ -1,0 +1,2 @@
+Token 1: EmergencyPatient urgent=true
+Please call token 1
