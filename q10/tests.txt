@@ -1,0 +1,16 @@
+PASS blank ID rejected
+PASS negative age rejected
+PASS excessive age rejected
+PASS negative fee rejected
+PASS duplicate ID rejected
+PASS emergency first
+PASS senior second
+PASS regular last
+PASS empty queue
+PASS tele booking
+PASS occupied slot refused
+PASS standard fee
+PASS subsidy fee
+PASS ineligible fee
+PASS ID equality
+Passed 15 checks

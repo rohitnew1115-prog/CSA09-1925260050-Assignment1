@@ -1,0 +1,8 @@
+Queue order:
+P103 token=3 priority=0
+P102 token=2 priority=1
+P101 token=1 priority=2
+Booking 2026-12-28T09:00 TELE
+Standard: 240.00
+Subsidised: 120.00
+Patients=3 bookings=1 waiting=0

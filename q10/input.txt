@@ -1,0 +1,9 @@
+Demo scenario (embedded in app.Main)
+Doctor D1, General, fee 240.00
+Slots 2026-12-28 09:00 and 09:20
+P101 walk-in age 28
+P102 appointment age 68
+P103 emergency age 35
+Test scenario (embedded in app.Checks)
+Doctor D, General, fee 235.50, one slot at 09:00
+A age 59, B age 60, E emergency age 1
